@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="124 99 1024 1024" width="32" height="32" role="img" aria-labelledby="title">
+<title id="title">SquadGoo Coin — SG currency mark</title>
+<defs>
+<linearGradient id="warm" gradientUnits="userSpaceOnUse" x1="337" y1="277" x2="885" y2="917">
+<stop stop-color="#F65B0B"/><stop offset="1" stop-color="#FFBC18"/>
+</linearGradient>
+<linearGradient id="plum" gradientUnits="userSpaceOnUse" x1="640" y1="355" x2="640" y2="930">
+<stop stop-color="#5E2563"/><stop offset="1" stop-color="#494078"/>
+</linearGradient>
+</defs>
+<path id="currency" fill="#F8AC19" d="M 599 176 L 655 176 L 655 348 L 599 371 Z M 599 908 L 655 933 L 655 1046 L 599 1046 Z"/>
+<path id="upper-arc" fill="url(#plum)" d="M 475 524 C 535 412 654 355 787 355 C 860 355 917 367 981 382 C 992 385 996 390 995 402 L 986 514 C 983 550 953 554 945 523 C 928 445 857 409 778 409 C 650 409 592 512 581 607 C 553 575 517 549 475 524 Z"/>
+<path id="lower-arc" fill="url(#plum)" d="M 219 787 C 222 747 228 731 245 731 C 262 731 264 747 266 767 C 272 838 324 878 392 878 C 443 878 476 844 488 787 C 504 813 526 841 550 861 C 509 910 450 932 377 932 C 309 932 249 917 226 888 C 209 867 215 831 219 787 Z"/>
+<path id="sweep" fill="url(#warm)" d="M 620 316 L 617 360 C 616 382 607 396 586 396 C 567 396 560 386 555 367 C 542 335 504 313 456 313 C 394 313 354 348 354 394 C 354 441 389 475 476 548 C 561 619 575 640 619 724 C 680 842 737 877 807 877 C 833 877 847 867 847 840 L 847 709 C 847 674 838 663 803 663 L 777 663 C 746 663 746 626 777 626 L 1017 626 C 1048 626 1048 663 1017 663 L 1009 663 C 977 663 968 675 968 709 L 968 849 C 968 865 961 875 943 886 C 894 916 835 933 768 933 C 632 933 544 857 485 754 C 444 683 402 649 347 602 C 282 547 256 499 256 438 C 256 335 342 262 465 262 C 514 262 574 276 606 292 C 616 297 621 304 620 316 Z"/>
+</svg>
+
